@@ -1,0 +1,14 @@
+
+#ifndef __CONFIG_HH__
+#define __CONFIG_HH__
+
+#undef PACKAGE
+#undef CONFIG_FILE
+#undef DEBUG
+#undef PACKAGE_VERSION
+#undef PACKAGE_LIBRARY_VERSION
+#undef PACKAGE_MAJOR_VERSION
+#undef PACKAGE_MICRO_VERSION
+#undef PACKAGE_MINOR_VERSION
+
+#endif // __CONFIG_H__
